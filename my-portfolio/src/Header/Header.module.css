@@ -1,0 +1,42 @@
+
+.nav {
+    position: sticky;
+    top: 0;
+    z-index: 50;
+    border-bottom: 1px solid var(--ring);
+    backdrop-filter: saturate(180%) blur(8px);
+    background: rgba(245, 239, 230, .7);
+}
+
+.navInner {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    height: 56px;
+}
+
+.brand {
+    font-weight: 600;
+    color: var(--pine);
+}
+
+.navLinks {
+    gap: 24px;
+}
+
+.navLinks a {
+    font-size: 14px;
+    opacity: .9;
+    color: inherit;
+    text-decoration: none;
+}
+
+.navLinks a:hover {
+    color: var(--pine);
+}
+
+@media (min-width:768px) {
+    .navLinks {
+        display: flex
+    }
+}
